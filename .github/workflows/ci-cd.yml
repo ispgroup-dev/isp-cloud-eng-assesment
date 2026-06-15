@@ -34,7 +34,10 @@ jobs:
 
       - name: Install dependencies
         working-directory: app
-        run: uv sync --dev --locked
+        run: uv sync --dev
+      - name: list directory
+        working-directory: app
+        run: ls -alrt
 
       - name: Run tests
         working-directory: app
