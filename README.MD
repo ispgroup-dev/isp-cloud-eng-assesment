@@ -164,7 +164,7 @@ Enhance the pipeline please :D
 
 ---
 
-## Task 6 – Production Deployment Design
+## Task 5 – Production Deployment Design
 
 Describe how you would deploy this application safely to production.
 
